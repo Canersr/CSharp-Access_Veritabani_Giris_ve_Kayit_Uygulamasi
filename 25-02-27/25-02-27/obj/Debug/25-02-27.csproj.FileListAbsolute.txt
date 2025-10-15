@@ -1,0 +1,22 @@
+C:\Users\User\Desktop\25-02-27\25-02-27\bin\Debug\25-02-27.exe.config
+C:\Users\User\Desktop\25-02-27\25-02-27\bin\Debug\25-02-27.exe
+C:\Users\User\Desktop\25-02-27\25-02-27\bin\Debug\25-02-27.pdb
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\25-02-27.csprojResolveAssemblyReference.cache
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\_25_02_27.Form1.resources
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\_25_02_27.Properties.Resources.resources
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\25-02-27.csproj.GenerateResource.Cache
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\25-02-27.exe
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\25-02-27.pdb
+C:\Users\User\Desktop\25-02-27\25-02-27\obj\Debug\_25_02_27.Form2.resources
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\bin\Debug\25-02-27.exe.config
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\bin\Debug\25-02-27.exe
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\bin\Debug\25-02-27.pdb
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\25-02-27.csproj.AssemblyReference.cache
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\_25_02_27.Form1.resources
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\_25_02_27.Form2.resources
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\_25_02_27.Properties.Resources.resources
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\25-02-27.csproj.GenerateResource.cache
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\25-02-27.csproj.CoreCompileInputs.cache
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\25-02-27.exe
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\25-02-27.pdb
+E:\C#\2.SINIF\2. DONEM\25-02-27\25-02-27\obj\Debug\25-02-27.exe.config
